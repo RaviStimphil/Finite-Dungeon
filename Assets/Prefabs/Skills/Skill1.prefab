@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8671970744821231712
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8671970744821231714}
+  - component: {fileID: 8671970744821231715}
+  - component: {fileID: 2902764351241706893}
+  m_Layer: 0
+  m_Name: Skill1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8671970744821231714
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8671970744821231712}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 350.58264, y: 110.10775, z: 2.6518347}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8671970744821231715
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8671970744821231712}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84631eafe46011845a7112255d5eadcf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  skillName: SWord SWINGS
+  skillDescription: DEAL DEAME BE SUPER
+  sourceObject: {fileID: 0}
+  targetObject: {fileID: 0}
+  valueNum: 
+  valueType: []
+  valueSource: 
+  weaponTypes:
+  - Sword
+  - Axe
+  weaponRank: 0
+  bonusEffectList: {fileID: 0}
+  sourceAmount: 0
+  targetAmount: 0
+  defenseStat: 
+  defenseValue: 0
+  ignoreValueMultipler: 1
+  ignoreValueAddition: 0
+  stunCheck: 0
+  targetType: SingleEnemy
+  randomTargetAmount: 0
+  additionalTargetAmount: 1
+  manaCost: 0
+--- !u!114 &2902764351241706893
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8671970744821231712}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d7707866251c294c93d3dd9db849fd4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  numbers:
+  - 100
+  terms:
+  - STR
+  align: 00
+  defensePercent: 0
+  defenseIgnore: 0
+  effectName: DirectDamage
+  effectCondition: targetHPPercent
+  skillRank: 0
+  statName: 
+  targetAlly: 0
+  conditionJudge: 0.5
+  reverseCondition: 0

@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7282994987489368948
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7282994987489368950}
+  - component: {fileID: 7282994987489368949}
+  m_Layer: 0
+  m_Name: Boy of the Desert Data
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7282994987489368950
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7282994987489368948}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 179.1383, y: 192.84854, z: -3.6554322}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7282994987489368949
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7282994987489368948}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6049051c932885043adbd9176bb580cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  regionName: Boy of the Desert
+  weaponStart: Sword, Lance, Light
+  HPGrowth: 370
+  MPGrowth: 230
+  STRGrowth: 50
+  DEFGrowth: 80
+  INTGrowth: 50
+  SPRGrowth: 50
+  AGIGrowth: 30
+  SwordGrowth: 35
+  LanceGrowth: 25
+  AxeGrowth: 30
+  BowGrowth: 20
+  DaggerGrowth: 20
+  FireGrowth: 20
+  WaterGrowth: 25
+  LightGrowth: 30
+  DarkGrowth: 20
+  FistGrowth: 20
+  SwordBase: 1
+  LanceBase: 1
+  AxeBase: 0
+  BowBase: 0
+  DaggerBase: 0
+  FireBase: 0
+  WaterBase: 0
+  LightBase: 1
+  DarkBase: 0
+  FistBase: 0

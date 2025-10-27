@@ -1,0 +1,170 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1784147812386980799
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1784147812386980797}
+  - component: {fileID: 1784147812386980796}
+  - component: {fileID: 1784147812386980795}
+  - component: {fileID: 1784147812386980792}
+  - component: {fileID: 1784147812386980790}
+  m_Layer: 0
+  m_Name: Hero1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1784147812386980797
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1784147812386980799}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 179.1383, y: 192.84854, z: -3.6554322}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1784147812386980796
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1784147812386980799}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4fb914960b91a4244b1077c92c360527, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  uniqueCharacter: {fileID: 0}
+  HPGrowth: 0
+  MPGrowth: 0
+  STRGrowth: 0
+  DEFGrowth: 0
+  INTGrowth: 0
+  SPRGrowth: 0
+  AGIGrowth: 0
+  SwordGrowth: 0
+  LanceGrowth: 0
+  AxeGrowth: 0
+  BowGrowth: 0
+  DaggerGrowth: 0
+  FireGrowth: 0
+  WaterGrowth: 0
+  LightGrowth: 0
+  DarkGrowth: 0
+  FistGrowth: 0
+  SwordBase: 0
+  LanceBase: 0
+  AxeBase: 0
+  BowBase: 0
+  DaggerBase: 0
+  FireBase: 0
+  WaterBase: 0
+  LightBase: 0
+  DarkBase: 0
+  FistBase: 0
+  SwordRank: 0
+  SpearRank: 0
+  AxeRank: 0
+  BowRank: 0
+  DaggerRank: 0
+  FireRank: 0
+  WaterRank: 0
+  LightRank: 0
+  DarkRank: 0
+  FistRank: 0
+--- !u!114 &1784147812386980795
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1784147812386980799}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14ae85cd9a871eb4c963cd79aec815c6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  level: 1
+  EXP: 0
+  HPStat: 25
+  HPCurrent: 25
+  MPStat: 15
+  MPCurrent: 15
+  STRStat: 4
+  DEFStat: 5
+  INTStat: 5
+  SPRStat: 5
+  AGIStat: 5
+  HPClone: 25
+  MPClone: 15
+  STRClone: 5
+  DEFClone: 5
+  INTClone: 5
+  SPRClone: 5
+  AGIClone: 5
+  regen: 0
+  priority: 0
+  damageOutputMultipler: 1
+  damageInputMultipler: 1
+  damageOutputAddition: 0
+  damageInputAddition: 0
+  damageThreshold: 0
+  healInputMultipler: 1
+  healOutputMultipler: 1
+  minimumCurrentHP: 0
+  equippedWeapon: 
+  damageWeapon: Fire
+  weaponWeaknesses: []
+  placement: 0
+  aggroPoints: 3
+  active: 0
+  siding: 0
+  stunPoints: 0
+  actionPoints: 1
+  isDead: 0
+--- !u!114 &1784147812386980792
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1784147812386980799}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ed40cb5e289c8d4d82ac2646a604452, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  recentDamage: {fileID: 0}
+  recentAttacker: {fileID: 0}
+  unitPanel: {fileID: 0}
+  unitSide: 0
+  damageAmount: 0
+  damageFlag: 0
+--- !u!114 &1784147812386980790
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1784147812386980799}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d64306133cc21a540a85ec28a6065e16, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  skills:
+  - {fileID: 8671970744821231712, guid: d782d5d0d8b95674084ff239f4661b01, type: 3}
+  - {fileID: 3223410619021383531, guid: 9b24712a6697b9e45a1e3d34d543d105, type: 3}
